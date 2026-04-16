@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Hugging Face model cache
+.cache/
+models/
+
+# Generated outputs
+benchmark_results.json
+audio/
+
+# Audio source files
+*.flac
+*.mp3
+*.m4a
+
+# Local development
+.claude/
+.python-version
+edge_asr_plan.md
+
+# OS
+.DS_Store
+Thumbs.db
